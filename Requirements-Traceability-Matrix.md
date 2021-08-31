@@ -1,26 +1,27 @@
 | Use Case ID |     Use Case      | Priority |   Status   | Test Case ID |              Test Case             |
 |:-----------:|:-----------------:|:--------:|:----------:|:------------:|:----------------------------------:|
-|      1      |   Waiting State   |   High   | Not Tested |     TCD1     | testWaitingState                   |
-|      2      |    Add a Recipe   |  Medium  |   Passed   |     TCD2     | testAddRecipe                      |
-|             |                   |          |   Passed   |     TCD3     | testAddRecipeCorrectness           |
-|      3      |  Delete a Recipe  |  Medium  |   Passed   |     TCD4     | testDeleteRecipe                   |
-|             |                   |          |   Failed   |     TCD5     | testDeleteRecipeCorrectness        |
-|             |                   |          |   Passed   |     TCD6     | testDeleteRecipeSorting            |
-|             |                   |          |   Passed   |     TCD7     | testDeleteLargerRecipe             |
-|             |                   |          |   Failed   |     TCD8     | testDeleteSmallerRecipe            |
-|      4      |   Edit a Recipe   |  Medium  |   Passed   |     TCD9     | testEditRecipe                     |
-|             |                   |          |   Passed   |     TCD10    | testEditRecipeCorrectness          |
-|             |                   |          |   Passed   |     TCD11    | testEditLargerRecipe               |
-|             |                   |          |   Failed   |     TCD12    | testEditSmallerRecipe              |
-|      5      |  Check Inventory  |   High   |   Passed   |     TCD13    | testCheckInventory                 |
-|      6      |   Add Inventory   |   High   |   Passed   |     TCD14    | testAddInventory                   |
-|             |                   |          |   Passed   |     TCD15    | testAddInventoryCorrectness        |
-|             |                   |          |   Passed   |     TCD16    | testAddCoffeeInventoryException    |
-|             |                   |          |   Passed   |     TCD17    | testAddMilkInventoryException      |
-|             |                   |          |   Passed   |     TCD18    | testAddSugarInventoryException     |
-|             |                   |          |   Passed   |     TCD19    | testAddChocolateInventoryException |
-|             |                   |          |   Passed   |     TCD20    | testAddInventoryException          |
-|      7      | Purchase Beverage |   High   |   Passed   |     TCD21    | testMakeCoffeeWithChange           |
-|             |                   |          |   Passed   |     TCD22    | testMakeCoffeeWithNoChange         |
-|             |                   |          |   Failed   |     TCD23    | testMakeCoffeeNotEnoughBalance     |
-|             |                   |          |   Failed   |     TCD24    | testMakeCoffeeLargerRecipe         |
+|      1      |   Waiting State   |   High   | Not Tested |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L102-L104)     | testWaitingState                   |
+|      2      |    Add a Recipe   |  Medium  |   Passed   |     [TCD2](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L113-L114)     | testAddRecipe                      |
+|             |                   |          |   Passed   |     [TCD3](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L126-L140)     | testAddRecipeCorrectness           |
+|      3      |  Delete a Recipe  |  Medium  |   Passed   |     [TCD4](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L149-L153)     | testDeleteRecipe                   |
+|             |                   |          |   Failed   |     [TCD5](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L162-168)     | testDeleteRecipeCorrectness        |
+|             |                   |          |   Passed   |     [TCD6](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L177-L183)     | testDeleteRecipeSorting            |
+|             |                   |          |   Passed   |     [TCD7](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L192-L196)     | testDeleteLargerRecipe             |
+|             |                   |          |   Failed   |     [TCD8](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L205-L209)     | testDeleteSmallerRecipe            |
+|      4      |   Edit a Recipe   |  Medium  |   Passed   |     [TCD9](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L218-L222)     | testEditRecipe                     |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L232-L237)    | testEditRecipeCorrectness          |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L246-L250)    | testEditLargerRecipe               |
+|             |                   |          |   Failed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L259-L263)    | testEditSmallerRecipe              |
+|      5      |  Check Inventory  |   High   |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L273-L287)    | testCheckInventory                 |
+|      6      |   Add Inventory   |   High   |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L299-L302)    | testAddInventory                   |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L314-L329)    | testAddInventoryCorrectness        |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L342-L345)    | testAddCoffeeInventoryException    |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L358-L361)    | testAddMilkInventoryException      |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L374-L377)    | testAddSugarInventoryException     |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L390-L393)    | testAddChocolateInventoryException |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L406-L409)    | testAddInventoryException          |
+|      7      | Purchase Beverage |   High   |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L419-L423)    | testMakeCoffeeWithChange           |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L433-L437)    | testMakeCoffeeWithNoChange         |
+|             |                   |          |   Passed   |     [TCD1](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L447-L451)    | testMakeCoffeeNotEnoughBalance     |
+|             |                   |          |   Failed   |     [TCD24](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L462-L466)    | testMakeCoffeeLargerRecipe         |
+|             |                   |          |   Failed   |     [TCD25](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L477-L481)    | testMakeCoffeeSmallerRecipe         |
