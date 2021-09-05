@@ -1,6 +1,6 @@
 # Welcome to the coffeemaker wiki!
 
-Coffeemaker is an assignment for practice testing for apply learned testing methods.
+Coffeemaker is an assignment for practice testing by apply learned testing methods.
 In this project, I use Jacoco which is a java plugin for gradle to check my code coverage.
 
 Home is this wiki homepage.
