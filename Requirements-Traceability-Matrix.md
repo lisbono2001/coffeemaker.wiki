@@ -12,15 +12,46 @@
 |             |                   |          |   Passed   |     [TCC10](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L232-L237)    | testEditRecipeCorrectness          |
 |             |                   |          |   Passed   |     [TCC11](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L246-L250)    | testEditLargerRecipe               |
 |             |                   |          |   Failed   |     [TCC12](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L259-L263)    | testEditSmallerRecipe              |
-|      5      |  Check Inventory  |   High   |   Passed   |     [TCC13](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L273-L287)    | testCheckInventory                 |
-|      6      |   Add Inventory   |   High   |   Passed   |     [TCC14](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L299-L302)    | testAddInventory                   |
+|             |                   |          |   Passed   |     [TCR1]  | testSetChocolateTextException                  |
+|             |                   |          |   Passed   |     [TCR2]  | testSetChocolateNegativeException              |
+|             |                   |          |   Passed   |     [TCR3]  | testSetCoffeeTextException                     |
+|             |                   |          |   Passed   |     [TCR4]  | testSetCoffeeNegativeException                 |
+|             |                   |          |   Passed   |     [TCR5]  | testSetMilkTextException                       |
+|             |                   |          |   Passed   |     [TCR6]  | testSetMilkNegativeException                   |
+|             |                   |          |   Passed   |     [TCR7]  | testSetSugarTextException                      |
+|             |                   |          |   Passed   |     [TCR8]  | testSetSugarNegativeException                  |
+|             |                   |          |   Passed   |     [TCR9]  | testSetPriceTextException                      |
+|             |                   |          |   Passed   |     [TCR10]  | testSetPriceNegativeException                 |
+|             |                   |          |   Passed   |     [TCR11]  | testSetRecipeCorrectly                        |
+|             |                   |          |   Passed   |     [TCR19]  | testSetNameNull                               |
+|      5      |  Compare Recipe   |  Medium  |   Passed   |     [TCR12]  | testEqualsSameObject                          |
+|             |                   |          |   Passed   |     [TCR13]  | testEqualsToNull                              |
+|             |                   |          |   Passed   |     [TCR14]  | testEqualsToAnotherObject                     |
+|             |                   |          |   Passed   |     [TCR15]  | testNullNamedEqualsToAnotherNamedObject       |
+|             |                   |          |   Passed   |     [TCR16]  | testNullNamedEqualsToAnotherNullNamedObject   |
+|             |                   |          |   Passed   |     [TCR17]  | testOnlySameNameRecipe                        |
+|             |                   |          |   Passed   |     [TCR18]  | testHashCode                                  |
+|      6      |  Check Inventory  |   High   |   Passed   |     [TCC13](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L273-L287)    | testCheckInventory                 |
+|      7      |   Add Inventory   |   High   |   Passed   |     [TCC14](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L299-L302)    | testAddInventory                   |
 |             |                   |          |   Passed   |     [TCC15](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L314-L329)    | testAddInventoryCorrectness        |
 |             |                   |          |   Passed   |     [TCC16](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L342-L345)    | testAddCoffeeInventoryException    |
 |             |                   |          |   Passed   |     [TCC17](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L358-L361)    | testAddMilkInventoryException      |
 |             |                   |          |   Passed   |     [TCC18](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L374-L377)    | testAddSugarInventoryException     |
 |             |                   |          |   Passed   |     [TCC19](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L390-L393)    | testAddChocolateInventoryException |
 |             |                   |          |   Passed   |     [TCC20](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L406-L409)    | testAddInventoryException          |
-|      7      | Purchase Beverage |   High   |   Passed   |     [TCC21](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L419-L423)    | testMakeCoffeeWithChange           |
+|             |                   |          |   Passed   |     [TCI1]         | testAddChocolateTextException |
+|             |                   |          |   Passed   |     [TCI2]         | testAddChocolateNegativeNumberException |
+|             |                   |          |   Passed   |     [TCI3]         | testAddCoffeeTextException |
+|             |                   |          |   Passed   |     [TCI4]         | testAddCoffeeNegativeNumberException |
+|             |                   |          |   Passed   |     [TCI5]         | testAddMilkTextException |
+|             |                   |          |   Passed   |     [TCI6]         | testAddMilkNegativeNumberException |
+|             |                   |          |   Passed   |     [TCI7]         | testAddSugarTextException |
+|             |                   |          |   Passed   |     [TCI8]         | testAddSugarNegativeNumberException |
+|      8      | Set Inventory     |   Low    |   Failed   |     [TCI9]         | testSetChocolateNegativeNumber |
+|             |                   |          |   Failed   |     [TCI10]         | testSetCoffeeNegativeNumber |
+|             |                   |          |   Failed   |     [TCI11]         | testSetMilkNegativeNumber |
+|             |                   |          |   Failed   |     [TCI12]         | testSetSugarNegativeNumber |
+|      9      | Purchase Beverage |   High   |   Passed   |     [TCC21](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L419-L423)    | testMakeCoffeeWithChange           |
 |             |                   |          |   Passed   |     [TCC22](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L433-L437)    | testMakeCoffeeWithNoChange         |
 |             |                   |          |   Passed   |     [TCC23](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L447-L451)    | testMakeCoffeeNotEnoughBalance     |
 |             |                   |          |   Failed   |     [TCC24](https://github.com/lisbono2001/coffeemaker/blob/main/src/test/java/edu/ncsu/csc326/coffeemaker/CoffeeMakerTest.java#L462-L466)    | testMakeCoffeeLargerRecipe         |
