@@ -1,6 +1,6 @@
 | Use Case ID |     Use Case      | Priority |   Status   | Test Case ID |              Test Case             |
 |:-----------:|:-----------------:|:--------:|:--------------------:|:------------:|:----------------------------------:|
-|      7      | Purchase Beverage |  Medium  |   Passed   |     TCC32    | mockTestMakeCoffeeWithChange    |
+|      7      | Purchase Beverage |  High    |   Passed   |     TCC32    | mockTestMakeCoffeeWithChange    |
 |             |                   |          |   Passed   |     TCC33    | mockTestMakeCoffeeWithNoChange             |
 |             |                   |          |   Passed   |     TCC34    | mockTestMakeCoffeeNotEnoughBalance         |
 |             |                   |          |   Failed   |     TCC35    | mockTestMakeCoffeeLargerRecipe             |
